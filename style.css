@@ -1,0 +1,380 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #17152d;
+    color: white;
+    min-height: 100vh;
+    padding: 25px 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    width: 100%;
+    max-width: 440px;
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-icon {
+    width: 45px;
+    height: 45px;
+    background: #8c63f7;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.brand h1 {
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.brand p {
+    font-size: 10px;
+    color: #a5a1c1;
+    margin-top: 4px;
+}
+
+.best-score {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: #272443;
+    padding: 9px 12px;
+    border-radius: 12px;
+}
+
+.best-score > span {
+    font-size: 20px;
+}
+
+.best-score small {
+    display: block;
+    color: #aaa5c6;
+    font-size: 8px;
+}
+
+.best-score strong {
+    font-size: 15px;
+}
+
+/* WELCOME */
+
+.welcome {
+    margin: 38px 0 25px;
+}
+
+.tag {
+    color: #b39aff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.welcome h2 {
+    font-size: clamp(27px, 8vw, 36px);
+    line-height: 1.25;
+    margin: 13px 0;
+    letter-spacing: -1.5px;
+}
+
+.welcome h2 span {
+    color: #a78bfa;
+}
+
+.welcome p {
+    font-size: 12px;
+    color: #aaa6c2;
+    line-height: 1.6;
+}
+
+/* GAME CARD */
+
+.game-card {
+    background: #ffffff;
+    color: #25223d;
+    padding: 23px 20px;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.game-stats {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #f6f3ff;
+    padding: 15px 8px;
+    border-radius: 15px;
+}
+
+.game-stats div:not(.stat-divider) {
+    text-align: center;
+}
+
+.game-stats small {
+    display: block;
+    color: #918ba7;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.game-stats strong {
+    display: block;
+    font-size: 25px;
+    color: #7954e8;
+    margin-top: 5px;
+}
+
+.stat-divider {
+    height: 35px;
+    width: 1px;
+    background: #ddd6f5;
+}
+
+/* NUMBER */
+
+.number-area {
+    text-align: center;
+    margin: 25px 0 20px;
+}
+
+.number-circle {
+    width: 125px;
+    height: 125px;
+    margin: auto;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 53px;
+    font-weight: 900;
+    color: white;
+    background: linear-gradient(145deg, #a78bfa, #7546e8);
+    box-shadow: 0 12px 30px rgba(121,84,232,0.3);
+    transition: 0.3s;
+}
+
+.number-area p {
+    color: #aaa4bd;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-top: 13px;
+}
+
+/* MESSAGE */
+
+.message {
+    background: #f5f2ff;
+    color: #7651d9;
+    padding: 13px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    line-height: 1.5;
+}
+
+/* INPUT */
+
+#guessForm label {
+    display: block;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
+}
+
+#guessInput {
+    width: 100%;
+    padding: 16px;
+    border: 2px solid #eeeaf7;
+    border-radius: 13px;
+    outline: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #292442;
+    text-align: center;
+    background: #faf9fd;
+}
+
+#guessInput:focus {
+    border-color: #906bf0;
+}
+
+#guessInput::placeholder {
+    color: #bbb6c9;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+#guessBtn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 13px;
+    background: linear-gradient(100deg, #7952e8, #a27cf8);
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#guessBtn span {
+    margin-left: 7px;
+    font-size: 18px;
+}
+
+#guessBtn:active {
+    transform: scale(0.97);
+}
+
+#guessBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* PROGRESS */
+
+.attempt-progress {
+    margin-top: 22px;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    color: #9690a9;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+.progress-track {
+    width: 100%;
+    height: 7px;
+    background: #eeeaf6;
+    border-radius: 20px;
+    margin-top: 9px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #8058ed, #b08aff);
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+/* RESTART */
+
+.restart-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: 1px solid #eae5f4;
+    border-radius: 12px;
+    color: #6651a3;
+    background: white;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.restart-btn:active {
+    background: #f5f2ff;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #a6a0c1;
+}
+
+footer p {
+    font-size: 11px;
+}
+
+footer small {
+    display: block;
+    font-size: 8px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+/* ANIMATION */
+
+@keyframes pop {
+    0% { transform: scale(0.8); }
+    60% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+.pop {
+    animation: pop 0.35s ease;
+}
+
+/* MOBILE */
+
+@media (max-width: 380px) {
+
+    body {
+        padding: 20px 12px;
+        align-items: flex-start;
+    }
+
+    .game-card {
+        padding: 19px 15px;
+    }
+
+    .brand h1 {
+        font-size: 14px;
+    }
+
+    .best-score {
+        padding: 8px;
+    }
+
+    .welcome {
+        margin-top: 30px;
+    }
+
+    .number-circle {
+        width: 110px;
+        height: 110px;
+    }
+}
+
+@media (min-width: 600px) {
+    body {
+        padding: 40px 20px;
+    }
+}
